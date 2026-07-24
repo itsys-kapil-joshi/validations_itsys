@@ -16,6 +16,10 @@ output_summary.txt
 *.zip
 *.txt
 
+# Streamlit configurations (DO NOT IGNORE)
+!requirements.txt
+!packages.txt
+
 # IDE configs
 .vscode/
 .idea/
