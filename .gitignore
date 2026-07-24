@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local user reports
+Downlod_Reports/
+output_summary.txt
+*.xlsx
+*.zip
+*.txt
+
+# IDE configs
+.vscode/
+.idea/
+.gemini/

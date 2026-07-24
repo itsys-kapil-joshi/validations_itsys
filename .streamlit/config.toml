@@ -1,0 +1,14 @@
+[server]
+# Max upload size in MB (default Streamlit = 200). 2000 = ~2 GB.
+maxUploadSize = 2000
+maxMessageSize = 2000
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#6366f1"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e2e8f0"
+font = "sans serif"
