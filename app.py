@@ -205,6 +205,8 @@ with tab_val:
             # Nayi validation pe purane Google Maps results clear
             for k in ["gmaps_results", "gmaps_folder", "gmaps_excel_bytes", "gmaps_excel_name"]:
                 st.session_state.pop(k, None)
+            
+            st.toast("✅ Validation completed!")
 
         except Exception as e:
             st.error(f"❌ Error during validation: {e}")
@@ -246,6 +248,8 @@ with tab_val:
                 st.session_state.pop("dup_txt_content_prev", None)
                 st.session_state.pop("dup_xlsx_bytes_prev", None)
                 st.session_state.pop("dup_zip_bytes_prev", None)
+            
+            st.toast("✅ Import Check completed!")
 
         except Exception as e:
             st.error(f"❌ Error during Import Check: {e}")
@@ -326,7 +330,7 @@ with tab_val:
 
     if "dup_summary" in st.session_state:
         ds = st.session_state["dup_summary"]
-        st.success("SQL Database Import Verification completed successfully!")
+        st.success("Import Check completed successfully!")
         
         # Check if there is a previous dataset analysis to show
         has_prev_analysis = "dup_summary_prev" in st.session_state
