@@ -222,7 +222,7 @@ with tab_val:
                 temp1_path = path1
 
             st.info("🚀 Running SQL Import Check on Current file... Please wait.")
-            dup_txt_content, dup_xlsx_bytes, dup_zip_bytes, dup_summary = run_duplicate_check(path1)
+            dup_txt_content, dup_xlsx_bytes, dup_zip_bytes, dup_summary = run_duplicate_check(path1, ftype=ftype)
 
             st.session_state["dup_summary"] = dup_summary
             st.session_state["dup_txt_content"] = dup_txt_content
@@ -236,7 +236,7 @@ with tab_val:
                 if is_temp2:
                     temp2_path = path2
                 st.info("🚀 Running SQL Import Check on Previous file... Please wait.")
-                dup_txt_content_prev, dup_xlsx_bytes_prev, dup_zip_bytes_prev, dup_summary_prev = run_duplicate_check(path2)
+                dup_txt_content_prev, dup_xlsx_bytes_prev, dup_zip_bytes_prev, dup_summary_prev = run_duplicate_check(path2, ftype=ftype)
                 st.session_state["dup_summary_prev"] = dup_summary_prev
                 st.session_state["dup_txt_content_prev"] = dup_txt_content_prev
                 st.session_state["dup_xlsx_bytes_prev"] = dup_xlsx_bytes_prev

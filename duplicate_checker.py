@@ -61,14 +61,14 @@ def create_zip_archive(report_dir, base_dir, zip_filepath):
                 rel_path = os.path.relpath(abs_path, base_dir)
                 zipf.write(abs_path, rel_path)
 
-def run_duplicate_check(file_path):
+def run_duplicate_check(file_path, ftype='RMS'):
     """
     Simulates a MySQL LOAD DATA LOCAL INFILE import check on a file.
     Highly optimized version utilizing fully vectorized operations to handle 100MB+ files instantly.
     """
     output_lines = []
     output_lines.append("============ STARTING SQL DATABASE IMPORT CHECK ============")
-    output_lines.append(f"Analyzing file: {os.path.basename(file_path)}")
+    output_lines.append(f"Analyzing file: {os.path.basename(file_path)} (File Type: {ftype})")
 
     # 1. Load File
     delimiter = detect_delimiter(file_path)
